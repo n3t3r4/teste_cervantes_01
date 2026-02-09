@@ -39,7 +39,3 @@ C:\Users\arthu\source\repos\Cadastro\Cadastro\obj\Release\Cadastro.csproj.CoreCo
 C:\Users\arthu\source\repos\Cadastro\Cadastro\obj\Release\Cadastro.csproj.Up2Date
 C:\Users\arthu\source\repos\Cadastro\Cadastro\obj\Release\Cadastro.exe
 C:\Users\arthu\source\repos\Cadastro\Cadastro\obj\Release\Cadastro.pdb
-C:\Users\arthu\source\repos\Cadastro\Cadastro\bin\Release\Cadastro.exe.manifest
-C:\Users\arthu\source\repos\Cadastro\Cadastro\bin\Release\Cadastro.application
-C:\Users\arthu\source\repos\Cadastro\Cadastro\obj\Release\Cadastro.exe.manifest
-C:\Users\arthu\source\repos\Cadastro\Cadastro\obj\Release\Cadastro.application

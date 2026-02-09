@@ -101,12 +101,12 @@ Revise suas credenciais no arquivo database.cs
 
         private void button1_Click(object sender, EventArgs e)
         {
-            idSelect = Convert.ToInt32((int)numericUpDown1.Value);
-            if (idSelect == 0)
-            {
-                MessageBox.Show("Campo númerico deve ser maior que zero");
-                return;
-            }
+            //idSelect = Convert.ToInt32((int)numericUpDown1.Value);
+            //if (idSelect == 0)
+            //{
+            //    MessageBox.Show("Campo númerico deve ser maior que zero");
+            //    return;
+            //}
             try
             {
                 using (var conection = database.GetConnection())
